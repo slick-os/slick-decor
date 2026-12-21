@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<wayfire>
+	<plugin name="slick-decor">
+		<_short>SlickOS Decoration</_short>
+		<_long>SlickOS rounded border, floating controls, and bottom label pill.</_long>
+		<category>Effects</category>
+	</plugin>
+</wayfire>
